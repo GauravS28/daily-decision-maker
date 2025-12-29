@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Daily Decision Maker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>🎯 Daily Decision Maker</h1>
+    <p class="subtitle">Can't decide? Let fate choose 😄</p>
+
+    <div class="input-box">
+      <input type="text" id="optionInput" placeholder="Enter option (e.g. Pizza)">
+      <button id="addOption">Add</button>
+    </div>
+
+    <ul id="optionsList"></ul>
+
+    <button id="spinBtn" class="spin">🎡 Spin</button>
+
+    <div class="result">
+      <h2 id="resultText">Your decision will appear here</h2>
+    </div>
+
+    <div class="history">
+      <h3>🕘 Decision History</h3>
+      <ul id="historyList"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
